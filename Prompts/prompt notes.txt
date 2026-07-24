@@ -1,0 +1,41 @@
+Context: [what exists now]. 
+Goal: [what should exist after]. 
+Constraints: [what must not change / what to use / what to avoid]. 
+Verification: [how I'll confirm this worked].
+
+
+
+
+-- 4 steps example 
+
+Context: empty directory, Node 20+ installed. 
+Goal: create index2.js that fetches the top 5 crypto prices from the CoinGecko free API (no key required) and prints them as a clean table - name, current price, 24-hour change. 
+Constraints: use native fetch, no dependencies, single file, plain JavaScript. 
+Verification: I'll run node index2.js and confirm the table appears.
+
+-- update with @ file reference
+
+Context: @index2.js 
+Goal: Update index2.js so current price uses AUD
+Constraints: use native fetch, no dependencies, single file, plain JavaScript. 
+Verification: I'll run node index2.js and confirm the table appears.
+
+
+-- weather checker
+
+Context: empty directory, Node 20+ installed. 
+Goal: create currentconditions.js that fetches the current weather conditons for Wellington New Zealand from the Accuweather Core Weather free API (no key required) and prints them as a clean table - Observed Date Time, weather description, Temperature. 
+Constraints: use native fetch, no dependencies, single file, plain JavaScript. 
+Verification: I'll run node currentconditions.js and confirm the table appears.
+
+
+--update weather checker to add location to the report
+
+Context: @currentconditions.js.
+Goal: Update currentconditions.js to add wind speed and wind direction to the printed table as the last 2 columns.
+Constraints: use native fetch, no dependencies, single file, plain JavaScript. 
+Verification: I'll run node @currentconditions.js and confirm the table appears.
+
+
+
+Get the wind direction for Wellington from open meteo for now and display in a table
