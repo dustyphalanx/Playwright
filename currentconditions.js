@@ -4,7 +4,7 @@ const LONGITUDE = 174.7762;
 
 const FORECAST_URL =
   `https://api.open-meteo.com/v1/forecast?latitude=${LATITUDE}&longitude=${LONGITUDE}` +
-  '&current=temperature_2m,weather_code,wind_speed_10m,wind_direction_10m&timezone=Pacific/Auckland';
+  '&current=temperature_2m,weather_code,wind_speed_10m,wind_direction_10m,dew_point_2m&timezone=Pacific/Auckland';
 
 // WMO Weather interpretation codes, per Open-Meteo docs.
 const WEATHER_DESCRIPTIONS = {
@@ -51,6 +51,7 @@ function printTable(current) {
     Temperature: `${current.temperature_2m}°C`,
     'Wind Speed': `${current.wind_speed_10m} km/h`,
     'Wind Direction': `${current.wind_direction_10m}°`,
+    'Dew Point': `${current.dew_point_2m}°C`,
   };
   console.table([row]);
 }

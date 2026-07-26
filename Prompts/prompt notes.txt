@@ -36,6 +36,13 @@ Goal: Update currentconditions.js to add wind speed and wind direction to the pr
 Constraints: use native fetch, no dependencies, single file, plain JavaScript. 
 Verification: I'll run node @currentconditions.js and confirm the table appears.
 
+Context: @currentconditions.js.
+Goal: Update currentconditions.js to add dew point to the printed table as the last column.
+Constraints: use native fetch, no dependencies, single file, plain JavaScript. 
+Verification: I'll run node @currentconditions.js and confirm the table appears.
+
+
+
 
 
 Get the wind direction for Wellington from open meteo for now and display in a table
