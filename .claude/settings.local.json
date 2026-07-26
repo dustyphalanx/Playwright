@@ -1,7 +1,18 @@
 {
   "permissions": {
+    "deny": [
+      "bash(rm -rf *)",
+      "bash(git push --force *)"
+    ],
+    "ask": [
+      "bash(git push *)",
+      "bash(git commit *)"
+    ],
     "allow": [
-      "Bash(node index.js)"
+      "Bash(node index.js)",
+      "bash(npm run dev)",
+      "bash(npm test)",
+      "bash(npm run typecheck)"
     ]
   }
 }

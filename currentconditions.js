@@ -65,3 +65,6 @@ main().catch((error) => {
   console.error('Failed to fetch current conditions:', error.message);
   process.exitCode = 1;
 });
+
+
+//confirming this is written to the branch not the main in git
